@@ -1,4 +1,4 @@
-# Eleftherios Spyrellis
+# Eleftherios Spyrellis 👋
 
 Full-stack web developer in Thessaloniki. I build with React, Next.js and TypeScript, work on production business systems daily, and use AI as a tool in that workflow.
 
